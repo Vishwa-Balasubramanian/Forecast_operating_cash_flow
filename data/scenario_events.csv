@@ -1,0 +1,7 @@
+event,detail,effective,effect
+customer acquired by slow payer,C002,2024-07-01,+18 days payment delay
+quarter-end payment run held,2022Q2,,last run of quarter moved to first run of next quarter
+quarter-end payment run held,2022Q3,,last run of quarter moved to first run of next quarter
+quarter-end payment run held,2022Q4,,last run of quarter moved to first run of next quarter
+quarter-end payment run held,2023Q2,,last run of quarter moved to first run of next quarter
+quarter-end payment run held,2024Q2,,last run of quarter moved to first run of next quarter
